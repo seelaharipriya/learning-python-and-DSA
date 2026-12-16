@@ -1,0 +1,5 @@
+friends = ["Anitha", "Divya", "Sravani"]
+print(friends)
+print(friends[0])
+friends.append("Haripriya")
+print(friends)
